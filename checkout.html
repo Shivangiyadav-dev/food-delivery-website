@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+    <div class="checkout-container">
+
+        <h1>Checkout</h1>
+        <form id="checkout-form">
+
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label>Phone Number</label>
+    <input type="text" id="phone" placeholder="Enter phone number">
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter email">
+
+    <label>Address</label>
+    <textarea id="address" placeholder="Enter address"></textarea>
+
+    <label>City</label>
+    <input type="text" id="city" placeholder="Enter city">
+
+    <label>Pincode</label>
+    <input type="text" id="pincode" placeholder="Enter pincode">
+
+    <h3>Payment Method</h3>
+    <div class="payment-options">
+
+    <label>
+        <input type="radio" name="payment" value="Cash on Delivery" checked>
+        Cash on Delivery
+    </label>
+
+    <label>
+        <input type="radio" name="payment" value="UPI">
+        UPI
+    </label>
+
+    <label>
+        <input type="radio" name="payment" value="Card">
+        Card
+    </label>
+    </div>
+
+    <button type="submit" class="checkout-btn">
+        Place Order
+    </button>
+
+</form>
+    </div>
+
+    <script src="javascript/checkout.js"></script>
+    
+</body>
+</html>

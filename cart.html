@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My cart</title>
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="navber">
+            <div class="nav-logo">
+                <div class="logo"></div>
+            </div>
+            <div class="nav-link">
+                <a href="index.html">Home</a>
+                <a href="index.html">Menu</a>
+                <a href="#">Offers</a>
+                <a href="cart.html">Cart</a>
+            </div>
+        </div>
+    </header>
+    <h2 class="cart-title">
+        <i class="fa-solid fa-cart-shopping"></i>
+        My Cart
+    </h2>
+    <div class="container">
+
+        <div class="cart-items">
+
+        </div>
+    </div>
+    <div class="summary-box">
+    <h2>Order Summary</h2>
+    <div class="summary-row">
+
+      <span>Subtotal</span>
+         <span>₹<span id="subtotal">170</span></span>
+    </div>
+    
+
+    <div class="summary-row">
+        <span>Delivery Fee</span>
+        <span>₹<span id="delivery-fee">40</span></span>
+    </div>
+
+    <hr>
+
+    <div class="summary-row total-row">
+        <span>Total</span>
+        <span>₹<span id="total">0</span></span>
+    </div>
+
+    <button class="checkout-btn">
+        Proceed to Checkout
+    </button>
+
+</div>
+
+    <script src="javascript/cart.js"></script>
+</body>
+
+</html>

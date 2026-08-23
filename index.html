@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><food-delivery></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <div class="logo">
+                    <!-- <img src="images/logo.png" alt="Logo"> -->
+                </div>
+            </div>
+            <div class=nav-address>
+                <div class="address-icon border">
+                    <i class="fa-solid fa-house"></i>
+                    <p>Home</p>
+                </div>
+            </div>
+            <div class="right-nav ">
+                <button class="signup-btn">Sign Up</button>
+                <button class="login-btn">Login</button>
+                <button class="cartId"style="display:none;">
+                    <i class="fa-solid fa-cart-shopping"></i>Cart
+                </button>
+                <div class="profileIcon">
+                   <i class="fa-solid fa-circle-user"></i> 
+            </div>
+            <div class="profileBox"
+            style =" display: none;">
+            <p class= "name"></p>
+            <p class="email"></p> 
+            </div>      
+        
+            </div> 
+
+        </div>
+    </header>
+    <section class="hero-section">
+        <div class="hero-left">
+                <h1>Order food online</h1>
+                <p>Find the best food near you</p>
+                <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="search-input" placeholder = "Search here">
+                </div>
+            </div>
+            <div class="hero-right">
+                <img src="images/food.png" alt="food">
+            </div>
+         </section>
+    <div class="foot-panel1">
+        <h2>Starter</h2>
+    </div>
+    <section class="shop-section">
+        <div class=" box" data-id="101">
+            <div class="box-image">
+                <img src="images/momos.jpg" alt="momos">
+            </div>
+            <h2> Veg-momos</h2>
+            <div class="price">
+            <p>&#8377;120</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+        <div class=" box" data-id="102">
+            <div class="box-image">
+                <img src="images/sandwich.jpg" alt="sandwich">
+            </div>
+            <h2> Sandwich</h2>
+            <div class="price">
+            <p>&#8377;90</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class=" box" data-id="103">
+            <div class="box-image">
+                <img src="images/noodle.jpg" alt="noodle">
+            </div>
+            <h2> Noodle</h2>
+            <div class="price">
+            <p>&#8377;170</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+           <div class=" box" data-id="104">
+            <div class="box-image">
+                <img src="images/pani-puri.jpg" alt="pani-puri">
+            </div>
+            <h2> Pani-Puri</h2>
+            <div class="price">
+            <p>&#8377;130</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="105">
+            <div class="box-image">
+                <img src="images/pizza.jpg" alt="pizza">
+            </div>
+            <h2> Pizza</h2>
+            <div class="price">
+            <p>&#8377;500</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class=" box" data-id="106">
+            <div class="box-image">
+                <img src="images/samosas.jpg" alt="samosas">
+            </div>
+            <h2> Samosas</h2>
+            <div class="price">
+            <p>&#8377;100</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div> 
+         <div class="box" data-id="107">
+            <div class="box-image">
+                <img src="images/pasta.jpg" alt="pasta">
+            </div>
+            <h2> Pasta</h2>
+            <div class="price">
+            <p>&#8377;150</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div> 
+        <div class=" box" data-id="108">
+            <div class="box-image">
+                <img src="images/sushi.jpg" alt="sushi">
+            </div>
+            <h2> Sushi</h2>
+            <div class="price">
+            <p>&#8377;300</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div> 
+        <div class="foot-panel2">
+            <h2>Drink</h2>
+        </div>
+        <div class=" box" data-id="109">
+            <div class="box-image">
+                <img src="images/Coca-COla.jpg" alt="Coca-COla">
+            </div>
+            <h2> Cola-Cola</h2>
+            <div class="price">
+            <p>&#8377;50</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+        <div class="box" data-id="110">
+            <div class="box-image">
+                <img src="images/Cold Coffee.jpg" alt="Cold Coffee">
+            </div>
+
+            <h2> Cold Coffee</h2>
+            <div class="price">
+            <p>&#8377;90</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+        <div class=" box" data-id="111">
+            <div class="box-image">
+                <img src="images/Hot coffee.jpg" alt="Hot coffee">
+            </div>
+            <h2> Hot Coffee</h2>
+            <div class="price">
+            <p>&#8377;90</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="112">
+            <div class="box-image">
+                <img src="images/Milkshake.jpg" alt="Milkshake">
+            </div>
+            <h2> Milkshake</h2>
+            <div class="price">
+            <p>&#8377;90</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class=" box" data-id="113">
+            <div class="box-image">
+                <img src="images/mango-juice.jpg" alt="mango-juice">
+            </div>
+            <h2> Mango-juice</h2>
+            <div class="price">
+            <p>&#8377;90</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class= "box" data-id="114">
+            <div class="box-image">
+                <img src="images/tomato soup.jpg" alt="tomato soup">
+            </div>
+            <h2> Tomato-Soup</h2>
+            <div class="price">
+            <p>&#8377;80</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="115">
+            <div class="box-image">
+                <img src="images/lemonade.jpg" alt="lemonade">
+            </div>
+            <h2> Lemonade</h2>
+            <div class="price">
+            <p>&#8377;100</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class=cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="116">
+            <div class="box-image">
+                <img src="images/chai.jpg" alt="chai">
+            </div>
+            <h2> Chai</h2>
+            <div class="price">
+            <p>&#8377;20</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+        <div class="foot-panel3">
+            <h2>Main course</h2>
+        </div>
+         <div class="box" data-id="117">
+            <div class="box-image">
+                <img src="images/Puri-Sabji.jpg" alt="Puri-Sabji">
+            </div>
+            <h2> Puri-Sabji</h2>
+            <div class="price">
+            <p>&#8377;170</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="118">
+            <div class="box-image">
+                <img src="images/Pav-bhaji.jpg" alt="Pav-bhaji">
+            </div>
+            <h2> Pav-bhaji</h2>
+            <div class="price">
+            <p>&#8377;150</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="119">
+            <div class="box-image">
+                <img src="images/Litti-chokha.jpg" alt="Litti-chokha">
+            </div>
+            <h2> Litti-chokha</h2>
+            <div class="price">
+            <p>&#8377;120</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="120">
+            <div class="box-image">
+                <img src="images/khichadi.jpg" alt="khichadi">
+            </div>
+            <h2> khichadi</h2>
+            <div class="price">
+            <p>&#8377;30</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="121">
+            <div class="box-image">
+                <img src="images/pulav.jpg" alt="pulav">
+            </div>
+            <h2> Pulav</h2>
+            <div class="price">
+            <p>&#8377;100</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="122">
+            <div class="box-image">
+                <img src="images/chicken biryani.jpg" alt="chicken biryani">
+            </div>
+            <h2> Chicken biryani</h2>
+            <div class="price">
+            <p>&#8377;170</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="123">
+            <div class="box-image">
+                <img src="images/fry-rice.jpg" alt="fry-rice">
+            </div>
+            <h2> Fry-rice</h2>
+            <div class="price">
+            <p>&#8377;50</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+         <div class="box" data-id="124">
+            <div class="box-image">
+                <img src="images/Chhole bhature.jpg" alt="Chhole bhature">
+            </div>
+            <h2> Chhole bhature</h2>
+            <div class="price">
+            <p>&#8377;150</p>
+            </div>
+            <div class="controls">
+            <select class="quantity">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <select class="size">
+                <option>Half</option>
+                <option>Full</option>
+            </select>
+            </div>
+            <button class="cart-btn">
+                Add to Cart
+            </button>
+
+        </div>
+        <div class="video-section">
+        <video autoplay muted loop>
+            <source src="images/video/video6.mp4" type="video/mp4">
+        </video>
+    </div>
+         </section>
+         <section class="Why-choose">
+            <h2>WHY Choose Us?</h2>
+            <div class="feartures">
+                <div class="fearture-box">
+                    <h3><i class="fa-solid fa-truck-fast"></i>Fast Delivery</h3>
+                    <p>Get your food delivered quickly.</p>
+                </div>
+                <div class="feature-box">
+                    <h3><i class="fa-solid fa-utensils"></i>Fresh Food</h3>
+                    <p>Prepared with fresh ingredients.</p>
+                </div>
+                <div class="feature-box">
+                    <h3><i class="fa-solid fa-star"></i>Best Quality</h3>
+                    <p>Delicious meals every time.</p>
+                </div>
+            </div>
+         </section>
+         <section class="reviews">
+            <h2>Customer Reviews</h2>
+            <div class="review-container">
+                <div class="review-card">
+                    <h3>Priya</h3>
+                    <p><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </p>
+                    <p>Food was delicious and delivered on time.</p>
+                </div>
+                <div class="review-card">
+                    <h3>Rahul</h3>
+                    <p><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </p>
+                    <p>Excellent service and tasty food.</p>
+                </div>
+                <div class="review-card">
+                    <h3>Ananya</h3>
+                    <p><i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </p>
+                    <p>Highly recommended for quick delivery.</p>
+                </div>
+            </div>
+         </section>
+       <footer>
+         <div class="foot-panel4">
+            back to top
+         </div>
+
+         <div class="foot-panel5">
+            <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Foodie club</a>
+                <a>Investor Reletions</a>
+                <a>Foodie club Devices</a>
+                <a>Foodie club Science</a>
+            </ul>
+
+        
+         <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Foodie club</a>
+                <a>Investor Reletions</a>
+                <a>Foodie club Devices</a>
+                <a>Foodie club Science</a>
+            </ul>
+            <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Foodie club</a>
+                <a>Investor Reletions</a>
+                <a>Foodie club Devices</a>
+                <a>Foodie club Science</a>
+            </ul>
+              <ul>
+                <p>Get to know us</p>
+                <a>Careers</a>
+                <a>Blog</a>
+                <a>About Foodie club</a>
+                <a>Investor Reletions</a>
+                <a>Foodie club Devices</a>
+                <a>Foodie club Science</a>
+            </ul>
+        </div>
+        
+        <div class="foot-panel6">
+            <div class="logo"></div>
+        </div>
+
+        <div class="foot-panel7">
+            <div class="pages">
+                <a>Conditions of Use</a>
+                <a>Privacy Notice</a>
+                <a>Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                1996-2023, Foodie club.com, Inc. or its affiliates
+            </div>
+        </div>
+
+       </footer>
+       <script src="javascript/script.js"></script>
+        
+</body>
+
+</html>
