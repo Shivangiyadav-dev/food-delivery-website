@@ -218,9 +218,7 @@ if (email !== "" && password !== "") {
     if (savedUser === null) {
         loginError.innerText = "No account found. Please sign up first.";
     }
-    // else if (email === savedUser.email && password === savedUser.password) {
-    //     alert("Login successful!");
-    // }
+    
     else if (email === savedUser.email && password === savedUser.password) {
 
     alert("Login successful!");
