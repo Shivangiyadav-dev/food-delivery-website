@@ -1,9 +1,17 @@
+
+
+*{
+    box-sizing: border-box;
+}
+
+
 body{
     margin: 0;
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
     font-family: Arial,  sans-serif;
     background-color: #f5f5f5;
 }
@@ -14,6 +22,7 @@ body{
     padding: 35px;
     border-radius:15px ;
     text-align: center;
+    background-color: white;
      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
 
 }
@@ -26,11 +35,15 @@ body{
 
 #order-details{
     margin-bottom: 25px;
+    padding:20px;
+    background: #f7faf7;
+    border-radius: 10px;
 }
 
 #order-details p{
     font-size: 17px;
     margin: 10px,0;
+    color: #444;
 }
 
 #order-details h3 {
@@ -47,8 +60,20 @@ button {
     color: white;
     font-size: 16px;
     cursor: pointer;
+    transition: 0.3s;
 }
 
 button:hover{
     background-color: #006b22;
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .confirmation-container {
+        width: 100%;
+        padding: 22px 15px;
+    }
+
+    .confirmation-container h1 {
+        font-size: 23px;
+    }
 }

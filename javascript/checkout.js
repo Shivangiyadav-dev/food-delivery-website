@@ -53,10 +53,17 @@ form.addEventListener("submit", function(event) {
     }
     console.log("payment:", payment.value);
 
-    let cart=JSON.parse(localStorage.getItem("cart"));
-    console.log("cart:",cart);
+    // let cart=JSON.parse(localStorage.getItem("cart"));
+    // console.log("cart:",cart);
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+if (cart.length === 0) {
+    alert("Your cart is empty! Please add food items first.");
+    return;
+}
 
     let order = {
+        orderId: "FC-" + Date.now(),
     customer: {
         name: name,
         phone: phone,
@@ -78,6 +85,7 @@ console.log("Order saved");
 localStorage.removeItem("cart");
 
 console.log("Cart cleared");
+window.location.href = "order-confirmation.html";
 
 
     console.log("Place Order clicked");

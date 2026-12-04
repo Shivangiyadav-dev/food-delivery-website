@@ -73,20 +73,37 @@ box-sizing:border-box;
 
 .cartId{
     background-color: white;
-
+position: relative;
     color: green;
-    border: 2px solid transparent;
-    padding: 8px 15px;
-    border-radius: 5px;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
     cursor: pointer;
-    font-weight: bold;
-    display: flex;
+    font-size: 16px;
+    font-weight: 600;
+    display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 10px;
 }
 
 .cartId:hover{
     border: 2px solid black;
+}
+
+
+.cart-count {
+    position: absolute;
+    top: -2px;
+    right: -5px;
+    background: red;
+    color: white;
+    font-size: 11px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .profileIcon {
     /* background-color: white; */
@@ -421,3 +438,85 @@ ul a {
     
 
 }
+
+
+/* SIGNUP FORM DESIGN */
+
+.signup-form {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 350px;
+    max-width: calc(100% - 30px);
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.65),
+                0 10px 35px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.signup-form h2 {
+    text-align: center;
+    color: #222222;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.signup-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.signup-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.signup-form input:focus {
+    border-color: #ff6b35;
+    box-shadow: 0 0 4px rgba(255, 107, 53, 0.3);
+}
+
+.error-message {
+    color: #e53935;
+    font-size: 12px;
+    margin: -5px 0 5px;
+}
+
+.signup-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.signup-form button[type="submit"] {
+    background: #ff6b35;
+    color: white;
+    font-weight: bold;
+}
+
+.signup-form button[type="submit"]:hover {
+    background: #e85b28;
+}
+
+#close-signup {
+    background: #eeeeee;
+    color: #333333;
+}
+
+#close-signup:hover {
+    background: #dddddd;
+}
+

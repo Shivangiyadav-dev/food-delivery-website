@@ -28,9 +28,10 @@
             <div class="right-nav ">
                 <button class="signup-btn">Sign Up</button>
                 <button class="login-btn">Login</button>
-                <button class="cartId"style="display:none;">
-                    <i class="fa-solid fa-cart-shopping"></i>Cart
-                </button>
+                <div class="cartId"style="display:none;">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+              </div>
                 <div class="profileIcon">
                    <i class="fa-solid fa-circle-user"></i> 
             </div>
@@ -43,6 +44,63 @@
             </div> 
 
         </div>
+        <div class="signup-form" id="signup-form" style="display:none;">
+
+    <h2>Create Account</h2>
+
+    <form id="signupForm" novalidate>
+
+        <input type="text"
+               id="signup-name"
+               placeholder="Enter your name">
+
+               <p id="name-error" class="error-message"></p>
+
+        <input type="email"
+               id="signup-email"
+               placeholder="Enter your email">
+
+               <p id="email-error" class="error-message"></p>
+
+        <input type="password"
+               id="signup-password"
+               placeholder="Enter your password">
+
+        <p id="password-error" class="error-message"></p>
+
+        <button type="submit">Create Account</button>
+
+        <button type="button" id="close-signup">Cancel</button>
+
+    </form>
+        </div>
+    <div class="login-form signup-form" id="login-form"
+     style="display:none;">
+
+    <h2>Welcome Back!</h2>
+
+    <form id="loginForm" novalidate>
+
+        <input type="email"
+               id="login-email"
+               placeholder="Enter your email">
+
+        <p id="login-email-error" class="error-message"></p>
+
+        <input type="password"
+               id="login-password"
+               placeholder="Enter your password">
+
+        <p id="login-password-error" class="error-message"></p>
+
+        <p id="login-error" class="error-message"></p>
+
+        <button type="submit">Login</button>
+
+        <button type="button" id="close-login">Cancel</button>
+
+    </form>
+</div>
     </header>
     <section class="hero-section">
         <div class="hero-left">
